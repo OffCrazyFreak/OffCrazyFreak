@@ -21,6 +21,13 @@ I'm Jakov, a full-stack and DevOps engineer from Croatia. I'm doing an MSc in Co
 </p>
 
 <p align="center">
+<a href="https://kormilo.eu"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/kormilo-dark.svg">
+  <img src="./assets/cards/kormilo-light.svg" alt="Kormilo: free exam prep for the Croatian boat licence, in Croatian, English and German, with no account needed." width="480">
+</picture></a>
+</p>
+
+<p align="center">
 <a href="https://github.com/OffCrazyFreak/Creative-Cluster"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/creative-cluster-dark.svg">
   <img src="./assets/cards/creative-cluster-light.svg" alt="Creative Cluster: two public map sites share one React codebase." width="480">
