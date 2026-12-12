@@ -23,7 +23,7 @@ I'm Jakov, a full-stack and DevOps engineer from Croatia. I'm doing an MSc in Co
 <p align="center">
 <a href="https://kormilo.eu"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="./assets/cards/kormilo-dark.svg">
-  <img src="./assets/cards/kormilo-light.svg" alt="Kormilo: free exam prep for the Croatian boat licence, in Croatian, English and German, with no account needed." width="480">
+  <img src="./assets/cards/kormilo-light.svg" alt="Kormilo: free exam prep for the Croatian boat licence, in Croatian, English, German and Italian, with no account needed." width="480">
 </picture></a>
 </p>
 
